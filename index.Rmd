@@ -5,7 +5,13 @@ author:
   - "Mitchell O'Hara-Wild"
   - "Ursula Laa"
   - "Nicholas Spyrison"
-date: '30/10/2018'
+date: 2019-03-22
+pagetitle: "wombat::gganimate"
+citation:
+  event-title: "NUMBATs Workshop"
+  genre: "Workshop"
+slides-hub:
+  slug: wombat-gganimate
 output:
   xaringan::moon_reader:
     chakra: ./libs/remark-latest.min.js
