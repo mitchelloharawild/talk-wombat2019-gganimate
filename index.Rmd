@@ -10,7 +10,8 @@ pagetitle: "wombat::gganimate"
 citation:
   event-title: "NUMBATs Workshop"
   genre: "Workshop"
-slides-hub:
+hub:
+  repo: mitchelloharawild/slides
   slug: wombat-gganimate
 output:
   xaringan::moon_reader:
